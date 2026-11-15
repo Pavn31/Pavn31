@@ -49,6 +49,7 @@ Currently learning, building, and looking for meaningful collaborations.
 | [GhostFiles](https://github.com/Pavn31/GhostFiles) | Lightweight, privacy-conscious file management and sharing. |
 | [Smart Blind Stick](https://github.com/Pavn31/Smart-Blind-Stick) | Arduino assistive technology with obstacle detection and alerts. |
 | [Portfolio](https://github.com/Pavn31/Portfolio) | A cinematic personal space for projects and experiments. |
+| [PixelVault](https://github.com/Pavn31/PixelVault) | Pixel-themed project in active development. |
 
 ## Contact
 
