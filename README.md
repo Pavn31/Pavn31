@@ -28,7 +28,7 @@
 
 I'm a student developer from Belagavi, India, interested in building useful software and understanding how technology works beneath the surface.
 
-My interests lie at the intersection of **Artificial Intelligence, Cybersecurity, Software Engineering, Linux, and Embedded Systems.**
+My interests lie at the intersection of **Artificial Intelligence, Cybersecurity, Software Engineering, Linux.**
 
 I enjoy experimenting, developing practical applications, exploring system architecture, and learning through building.
 
