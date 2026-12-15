@@ -108,7 +108,7 @@ Currently exploring:
 
 <img src="assets/stars.jpeg" width="28" alt="Red star" />
 
-«Entre sombras, encontré mi esencia.»
+*Entre sombras, encontré mi esencia*
 
 <sub>BUILDING WITH CURIOSITY. IMPROVING WITH EVERY COMMIT.</sub>
 
