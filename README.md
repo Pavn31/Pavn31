@@ -1,97 +1,115 @@
  <div align="center">
 
-<table align="center">
-<tr>
-<td align="right"><h1>Pavan Badiger</h1></td>
-<td align="left"><img src="assets/stars.jpeg" width="42" alt="Red star accents" /></td>
-</tr>
-</table>
+<img src="assets/stars.jpeg" width="38" alt="Red star" />
 
-**AI & Data Science student · developer · cybersecurity enthusiast**
+# 𝔓𝔞𝔳𝔞𝔫 𝔅𝔞𝔡𝔦𝔤𝔢𝔯
 
-<a href="https://pavn31.dpdns.org/"><img src="https://img.shields.io/badge/portfolio-visit-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/pavn-badiger/"><img src="https://img.shields.io/badge/linkedin-connect-111111?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:pavanbadiger@gmail.com"><img src="https://img.shields.io/badge/email-say%20hello-111111?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+**AI & Data Science Student · Developer · Cybersecurity Enthusiast**
 
-</div>
+*Building things. Breaking assumptions. Understanding systems.*
+
+<a href="https://pavn31.dpdns.org/"><img src="https://img.shields.io/badge/PORTFOLIO-181315?style=flat-square&logo=googlechrome&logoColor=B76B73" /></a>
+<a href="https://www.linkedin.com/in/pavn-badiger/"><img src="https://img.shields.io/badge/LINKEDIN-181315?style=flat-square&logo=linkedin&logoColor=B76B73" /></a>
+<a href="mailto:pavanbadiger@gmail.com"><img src="https://img.shields.io/badge/CONTACT-181315?style=flat-square&logo=gmail&logoColor=B76B73" /></a>
 
 <br />
 
-<div align="center">
-<img src="assets/Gif.gif" width="680" height="240" alt="Pavan Badiger intro animation" style="width: 680px; max-width: 100%; height: 240px; object-fit: cover; border-radius: 16px;" />
-</div>
+<img src="assets/Gif.gif" width="680" height="240" alt="Pavan Badiger intro animation" />
 
-## About
+<br />
 
-I'm a student developer from Belagavi, India, interested in building useful software and exploring how technology works under the hood.
-
-My interests span **Artificial Intelligence, Cybersecurity, Software Engineering, Linux, and Embedded Systems.**
-
-I enjoy developing practical applications, experimenting with new technologies, and understanding systems beyond their surface-level functionality.
-
-Currently learning, building, and improving with every project.
-
-## Skills
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=3776AB)
-![Java](https://img.shields.io/badge/Java-111111?style=flat-square&logo=openjdk&logoColor=ED8B00)
-![C++](https://img.shields.io/badge/C%2FC%2B%2B-111111?style=flat-square&logo=cplusplus&logoColor=00599C)
-![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![HTML](https://img.shields.io/badge/HTML-111111?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS](https://img.shields.io/badge/CSS-111111?style=flat-square&logo=css3&logoColor=1572B6)
-![Arduino](https://img.shields.io/badge/Arduino-111111?style=flat-square&logo=arduino&logoColor=00979D)
-![Linux](https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux&logoColor=FCC624)
-![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=F05032)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-111111?style=flat-square&logo=springboot&logoColor=6DB33F)
-![MariaDB](https://img.shields.io/badge/MariaDB-111111?style=flat-square&logo=mariadb&logoColor=C0765A)
-![OpenCV](https://img.shields.io/badge/OpenCV-111111?style=flat-square&logo=opencv&logoColor=5C3EE8)
+<sub>✦ BELAGAVI, INDIA · EST. 2026 ✦</sub>
 
 </div>
 
-## Selected Work
+---
 
-Projects built around software engineering, security, AI, and practical problem-solving.
+## 𝔄𝔟𝔬𝔲𝔱 𝔐𝔢
 
-| Project | Description | Technologies |
+I'm a student developer from Belagavi, India, interested in building useful software and understanding how technology works beneath the surface.
+
+My interests lie at the intersection of **Artificial Intelligence, Cybersecurity, Software Engineering, Linux, and Embedded Systems.**
+
+I enjoy experimenting, developing practical applications, exploring system architecture, and learning through building.
+
+*Curiosity is the foundation. Engineering is the practice.*
+
+---
+
+## 𝔗𝔢𝔠𝔥𝔫𝔦𝔠𝔞𝔩 𝔄𝔯𝔰𝔢𝔫𝔞𝔩
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-181315?style=flat-square&logo=python&logoColor=B76B73)
+![Java](https://img.shields.io/badge/Java-181315?style=flat-square&logo=openjdk&logoColor=B76B73)
+![C++](https://img.shields.io/badge/C%2FC%2B%2B-181315?style=flat-square&logo=cplusplus&logoColor=B76B73)
+![JavaScript](https://img.shields.io/badge/JavaScript-181315?style=flat-square&logo=javascript&logoColor=B76B73)
+![HTML5](https://img.shields.io/badge/HTML5-181315?style=flat-square&logo=html5&logoColor=B76B73)
+![CSS3](https://img.shields.io/badge/CSS3-181315?style=flat-square&logo=css3&logoColor=B76B73)
+![Arduino](https://img.shields.io/badge/Arduino-181315?style=flat-square&logo=arduino&logoColor=B76B73)
+![Linux](https://img.shields.io/badge/Linux-181315?style=flat-square&logo=linux&logoColor=B76B73)
+![Git](https://img.shields.io/badge/Git-181315?style=flat-square&logo=git&logoColor=B76B73)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-181315?style=flat-square&logo=springboot&logoColor=B76B73)
+![MariaDB](https://img.shields.io/badge/MariaDB-181315?style=flat-square&logo=mariadb&logoColor=B76B73)
+![OpenCV](https://img.shields.io/badge/OpenCV-181315?style=flat-square&logo=opencv&logoColor=B76B73)
+
+</div>
+
+---
+
+## 𝔖𝔢𝔩𝔢𝔠𝔱𝔢𝔡 𝔚𝔬𝔯𝔨
+
+*Selected engineering projects and experiments.*
+
+| Project | Description | Stack |
 |:--|:--|:--|
-| [GhostFiles](https://github.com/Pavn31/GhostFiles) | Cross-platform desktop utility with Linux, Windows and macOS builds. | Python, PySide6 |
-| [CineBook](https://github.com/Pavn31/CineBook) | Full-stack cinema booking platform with seat selection and payment integration. | Java, Spring Boot, MariaDB |
-| [CatchPhish](https://github.com/Pavn31/CatchPhish) | Phishing and scam analysis platform focused on identifying suspicious content. | Python, AI, Cybersecurity |
-| [FarmGuard AI](https://github.com/Pavn31/FarmGuard-AI) | Smart agricultural monitoring combining computer vision and embedded hardware. | Python, OpenCV, ESP8266, C++ |
-| [PixelVault](https://github.com/Pavn31/PixelVault) | Image-based data hiding with passcode protection. | Python, Image Processing |
-| [Smart Blind Stick](https://github.com/Pavn31/Smart-Blind-Stick) | Assistive technology project with obstacle detection and alerts. | Arduino, Embedded C++ |
-| [Portfolio](https://github.com/Pavn31/Portfolio) | Personal portfolio showcasing development work and experiments. | HTML, CSS, JavaScript |
+| [GhostFiles](https://github.com/Pavn31/GhostFiles) | Cross-platform desktop utility with Linux, Windows and macOS builds. | Python · PySide6 |
+| [CineBook](https://github.com/Pavn31/CineBook) | Cinema booking platform with seat selection and payment integration. | Java · Spring Boot · MariaDB |
+| [CatchPhish](https://github.com/Pavn31/CatchPhish) | Phishing and scam analysis platform. | Python · AI · Security |
+| [FarmGuard AI](https://github.com/Pavn31/FarmGuard-AI) | Intelligent agricultural monitoring with computer vision and embedded hardware. | OpenCV · ESP8266 · C++ |
+| [PixelVault](https://github.com/Pavn31/PixelVault) | Passcode-protected image-based data hiding. | Python · Image Processing |
+| [Smart Blind Stick](https://github.com/Pavn31/Smart-Blind-Stick) | Assistive technology with obstacle detection and alerts. | Arduino · C++ |
 
-## Areas of Interest
+---
+
+## 𝔉𝔦𝔢𝔩𝔡𝔰 𝔒𝔣 𝔈𝔵𝔭𝔩𝔬𝔯𝔞𝔱𝔦𝔬𝔫
 
 - Artificial Intelligence & Machine Learning
 - Cybersecurity & Digital Forensics
-- Linux & Systems Programming
-- Backend Development & API Architecture
+- Linux Internals & Systems Programming
+- Backend Engineering & API Architecture
 - Computer Vision & Embedded Systems
-- Automation and Developer Tools
+- Automation & Developer Tools
 
-## Currently Exploring
+---
+
+## 𝔒𝔫 𝔗𝔥𝔢 𝔅𝔢𝔫𝔠𝔥
+
+Currently exploring:
 
 - Building intelligent applications with AI/ML.
 - Understanding Linux internals and system architecture.
 - Developing secure backend applications.
 - Exploring practical cybersecurity techniques.
 
-## Contact
+---
+
+## 𝔉𝔦𝔫𝔡 𝔐𝔢
 
 <div align="center">
 
-<a href="https://pavn31.dpdns.org/"><img src="https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://github.com/Pavn31"><img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/pavn-badiger/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://www.instagram.com/pavan__3.1/?hl=en"><img src="https://img.shields.io/badge/Instagram-111111?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="mailto:pavanbadiger@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://pavn31.dpdns.org/"><img src="https://img.shields.io/badge/PORTFOLIO-181315?style=flat-square&logo=googlechrome&logoColor=B76B73" /></a>
+<a href="https://github.com/Pavn31"><img src="https://img.shields.io/badge/GITHUB-181315?style=flat-square&logo=github&logoColor=B76B73" /></a>
+<a href="https://www.linkedin.com/in/pavn-badiger/"><img src="https://img.shields.io/badge/LINKEDIN-181315?style=flat-square&logo=linkedin&logoColor=B76B73" /></a>
+<a href="https://www.instagram.com/pavan__3.1/?hl=en"><img src="https://img.shields.io/badge/INSTAGRAM-181315?style=flat-square&logo=instagram&logoColor=B76B73" /></a>
+<a href="mailto:pavanbadiger@gmail.com"><img src="https://img.shields.io/badge/EMAIL-181315?style=flat-square&logo=gmail&logoColor=B76B73" /></a>
 
 <br /><br />
 
-<sub>Building with curiosity. Improving with every commit.</sub>
+<img src="assets/stars.jpeg" width="28" alt="Red star" />
+
+*Ad astra per aspera.*
+
+<sub>BUILDING WITH CURIOSITY. IMPROVING WITH EVERY COMMIT.</sub>
 
 </div>
