@@ -108,8 +108,6 @@ Currently exploring:
 
 <img src="assets/stars.jpeg" width="28" alt="Red star" />
 
-*Ad astra per aspera.*
-
 <sub>BUILDING WITH CURIOSITY. IMPROVING WITH EVERY COMMIT.</sub>
 
 </div>
