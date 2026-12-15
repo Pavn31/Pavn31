@@ -59,7 +59,6 @@ Currently learning, building, and looking for meaningful collaborations.
 <a href="https://github.com/Pavn31"><img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://www.linkedin.com/in/pavn-badiger/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://www.instagram.com/pavan__3.1/?hl=en"><img src="https://img.shields.io/badge/Instagram-111111?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://music.youtube.com/@Pavan__Badiger"><img src="https://img.shields.io/badge/YouTube-111111?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" /></a>
 <a href="mailto:pavanbadiger@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
