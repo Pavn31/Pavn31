@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <table align="center">
 <tr>
@@ -7,7 +7,7 @@
 </tr>
 </table>
 
-**AI & Data Science student · builder · curious mind**
+**AI & Data Science student · developer · cybersecurity enthusiast**
 
 <a href="https://pavn31.dpdns.org/"><img src="https://img.shields.io/badge/portfolio-visit-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/pavn-badiger/"><img src="https://img.shields.io/badge/linkedin-connect-111111?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -23,15 +23,20 @@
 
 ## About
 
-I’m a student developer from Belagavi, India, interested in turning ideas into useful software. I explore AI/ML, cybersecurity, automation, full-stack web development, Linux, and embedded systems through practical projects.
+I'm a student developer from Belagavi, India, interested in building useful software and exploring how technology works under the hood.
 
-Currently learning, building, and looking for meaningful collaborations.
+My interests span **Artificial Intelligence, Cybersecurity, Software Engineering, Linux, and Embedded Systems.**
+
+I enjoy developing practical applications, experimenting with new technologies, and understanding systems beyond their surface-level functionality.
+
+Currently learning, building, and improving with every project.
 
 ## Skills
 
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=3776AB)
+![Java](https://img.shields.io/badge/Java-111111?style=flat-square&logo=openjdk&logoColor=ED8B00)
 ![C++](https://img.shields.io/badge/C%2FC%2B%2B-111111?style=flat-square&logo=cplusplus&logoColor=00599C)
 ![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![HTML](https://img.shields.io/badge/HTML-111111?style=flat-square&logo=html5&logoColor=E34F26)
@@ -39,17 +44,41 @@ Currently learning, building, and looking for meaningful collaborations.
 ![Arduino](https://img.shields.io/badge/Arduino-111111?style=flat-square&logo=arduino&logoColor=00979D)
 ![Linux](https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux&logoColor=FCC624)
 ![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=F05032)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-111111?style=flat-square&logo=springboot&logoColor=6DB33F)
+![MariaDB](https://img.shields.io/badge/MariaDB-111111?style=flat-square&logo=mariadb&logoColor=C0765A)
+![OpenCV](https://img.shields.io/badge/OpenCV-111111?style=flat-square&logo=opencv&logoColor=5C3EE8)
 
 </div>
 
-## Selected work
+## Selected Work
 
-| Project | What it is |
-| --- | --- |
-| [GhostFiles](https://github.com/Pavn31/GhostFiles) | Lightweight, privacy-conscious file management and sharing. |
-| [Smart Blind Stick](https://github.com/Pavn31/Smart-Blind-Stick) | Arduino assistive technology with obstacle detection and alerts. |
-| [Portfolio](https://github.com/Pavn31/Portfolio) | A cinematic personal space for projects and experiments. |
-| [PixelVault](https://github.com/Pavn31/PixelVault) | Pixel-themed project in active development. |
+Projects built around software engineering, security, AI, and practical problem-solving.
+
+| Project | Description | Technologies |
+|:--|:--|:--|
+| [GhostFiles](https://github.com/Pavn31/GhostFiles) | Cross-platform desktop utility with Linux, Windows and macOS builds. | Python, PySide6 |
+| [CineBook](https://github.com/Pavn31/CineBook) | Full-stack cinema booking platform with seat selection and payment integration. | Java, Spring Boot, MariaDB |
+| [CatchPhish](https://github.com/Pavn31/CatchPhish) | Phishing and scam analysis platform focused on identifying suspicious content. | Python, AI, Cybersecurity |
+| [FarmGuard AI](https://github.com/Pavn31/FarmGuard-AI) | Smart agricultural monitoring combining computer vision and embedded hardware. | Python, OpenCV, ESP8266, C++ |
+| [PixelVault](https://github.com/Pavn31/PixelVault) | Image-based data hiding with passcode protection. | Python, Image Processing |
+| [Smart Blind Stick](https://github.com/Pavn31/Smart-Blind-Stick) | Assistive technology project with obstacle detection and alerts. | Arduino, Embedded C++ |
+| [Portfolio](https://github.com/Pavn31/Portfolio) | Personal portfolio showcasing development work and experiments. | HTML, CSS, JavaScript |
+
+## Areas of Interest
+
+- Artificial Intelligence & Machine Learning
+- Cybersecurity & Digital Forensics
+- Linux & Systems Programming
+- Backend Development & API Architecture
+- Computer Vision & Embedded Systems
+- Automation and Developer Tools
+
+## Currently Exploring
+
+- Building intelligent applications with AI/ML.
+- Understanding Linux internals and system architecture.
+- Developing secure backend applications.
+- Exploring practical cybersecurity techniques.
 
 ## Contact
 
@@ -61,9 +90,7 @@ Currently learning, building, and looking for meaningful collaborations.
 <a href="https://www.instagram.com/pavan__3.1/?hl=en"><img src="https://img.shields.io/badge/Instagram-111111?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="mailto:pavanbadiger@gmail.com"><img src="https://img.shields.io/badge/Email-111111?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
-</div>
-
-<div align="center">
+<br /><br />
 
 <sub>Building with curiosity. Improving with every commit.</sub>
 
